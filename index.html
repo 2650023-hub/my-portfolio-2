@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task 6 | Digital Wellness - Mariam Zahra</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0fdf4;
+            color: #1f2937;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #064e3b, #059669);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+        }
+
+        header p {
+            color: #d1fae5;
+        }
+
+        nav {
+            background-color: #022c22;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #6ee7b7;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 28px;
+            margin-bottom: 25px;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: #047857;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #d1fae5;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #065f46;
+            margin-bottom: 10px;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .profile img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #10b981;
+        }
+
+        .highlight {
+            background-color: #d1fae5;
+            color: #065f46;
+            padding: 15px;
+            border-left: 5px solid #059669;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .interest-box {
+            background-color: #ecfdf5;
+            padding: 20px;
+            border-radius: 10px;
+            border-top: 4px solid #10b981;
+        }
+
+        ul, ol {
+            padding-left: 25px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #a7f3d0;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #047857;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #ecfdf5;
+        }
+
+        tr:hover {
+            background-color: #d1fae5;
+        }
+
+        .graphic {
+            text-align: center;
+        }
+
+        svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        audio, video {
+            width: 100%;
+            max-width: 650px;
+            margin-top: 15px;
+        }
+
+        form {
+            display: grid;
+            gap: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #065f46;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #a7f3d0;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        button {
+            background-color: #059669;
+            color: white;
+            padding: 13px;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #047857;
+        }
+
+        footer {
+            background-color: #022c22;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            table {
+                font-size: 12px;
+            }
+
+            th, td {
+                padding: 7px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Digital Wellness & Smart Study Habits</h1>
+        <p>Building a Balanced and Productive Learning Lifestyle</p>
+        <p>Student Learning Profile | Air University</p>
+    </header>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="#profile">Profile</a>
+        <a href="#about">About Me</a>
+        <a href="#interests">Interests</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#graphic">Graphic</a>
+        <a href="#media">Media</a>
+        <a href="#registration">Registration</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- STUDENT PROFILE -->
+
+        <section class="card" id="profile">
+
+            <h2>Student Profile</h2>
+
+            <div class="profile">
+
+                <img src="profile picture/picture.jpeg"
+                     alt="Mariam Zahra Profile Picture">
+
+                <div>
+                    <h3>Mariam Zahra</h3>
+
+                    <p><strong>Registration Number:</strong> 2650023</p>
+
+                    <p><strong>Degree Program:</strong> BS Cybersecurity</p>
+
+                    <p><strong>University:</strong> Air University</p>
+
+                    <p><strong>Campus:</strong> BHU Campus</p>
+
+                    <p><strong>Academic Year:</strong> 2026</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT ME -->
+
+        <section class="card" id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                My name is <strong>Mariam Zahra</strong>.
+                I am a BS Cybersecurity student at Air University
+                BHU Campus.
+            </p>
+
+            <p>
+                I believe that smart study habits and digital
+                wellness are important for academic success.
+                Technology helps students learn, communicate,
+                and organize their educational activities.
+            </p>
+
+            <p>
+                My favorite subject is Introduction to Cybersecurity.
+                I am interested in computer technology, programming,
+                and learning new digital skills.
+            </p>
+
+            <p class="highlight">
+                My goal is to use technology responsibly,
+                improve my knowledge, and become a skilled
+                cybersecurity professional.
+            </p>
+
+        </section>
+
+        <!-- LEARNING INTERESTS -->
+
+        <section class="card" id="interests">
+
+            <h2>Digital Learning Interests</h2>
+
+            <div class="grid">
+
+                <div class="interest-box">
+
+                    <h3>Smart Learning</h3>
+
+                    <ul>
+                        <li>Online Educational Resources</li>
+                        <li>Digital Note Taking</li>
+                        <li>Learning Applications</li>
+                        <li>Virtual Classrooms</li>
+                    </ul>
+
+                </div>
+
+                <div class="interest-box">
+
+                    <h3>Digital Wellness</h3>
+
+                    <ul>
+                        <li>Healthy Study Breaks</li>
+                        <li>Time Management</li>
+                        <li>Responsible Technology Use</li>
+                        <li>Organized Study Schedule</li>
+                    </ul>
+
+                </div>
+
+                <div class="interest-box">
+
+                    <h3>Technology Skills</h3>
+
+                    <ul>
+                        <li>HTML and CSS</li>
+                        <li>C++ Programming</li>
+                        <li>Cybersecurity</li>
+                        <li>Computer Applications</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <h3 style="margin-top: 25px;">My Smart Study Routine</h3>
+
+            <ol>
+                <li>Set a clear learning goal.</li>
+                <li>Arrange study materials.</li>
+                <li>Study one topic at a time.</li>
+                <li>Take short breaks between study sessions.</li>
+                <li>Revise important concepts.</li>
+                <li>Review learning progress.</li>
+            </ol>
+
+        </section>
+
+        <!-- STUDY TIMETABLE -->
+
+        <section class="card" id="timetable">
+
+            <h2>Weekly Study Timetable</h2>
+
+            <p>
+                This timetable demonstrates an organized
+                weekly learning plan.
+            </p>
+
+            <table>
+
+                <tr>
+                    <th>Day</th>
+                    <th>Subject</th>
+                    <th>Study Activity</th>
+                    <th>Duration</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>Cybersecurity</td>
+                    <td>Concept Revision</td>
+                    <td>1 Hour</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Programming</td>
+                    <td>C++ Practice</td>
+                    <td>1 Hour</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Mathematics</td>
+                    <td>Problem Solving</td>
+                    <td>1 Hour</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>Artificial Intelligence</td>
+                    <td>Lecture Revision</td>
+                    <td>1 Hour</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>Web Development</td>
+                    <td>HTML Practice</td>
+                    <td>1 Hour</td>
+                </tr>
+
+                <tr>
+                    <td>Saturday</td>
+                    <td>Digital Skills</td>
+                    <td>Practical Learning</td>
+                    <td>1 Hour</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- HIGHLIGHTED INFORMATION -->
+
+        <section class="card">
+
+            <h2>Importance of Digital Wellness</h2>
+
+            <p class="highlight">
+                Digital wellness means using technology
+                in a balanced, responsible, and productive way.
+            </p>
+
+            <p>
+                Good digital habits can help students
+                organize their time, improve learning,
+                and maintain focus during educational activities.
+            </p>
+
+        </section>
+
+        <!-- SVG GRAPHIC -->
+
+        <section class="card graphic" id="graphic">
+
+            <h2>Digital Wellness Illustration</h2>
+
+            <p>
+                This SVG illustration represents
+                smart learning and digital technology.
+            </p>
+
+            <svg width="500" height="350"
+                 viewBox="0 0 500 350"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <!-- BACKGROUND -->
+
+                <rect width="500" height="350"
+                      rx="20"
+                      fill="#ecfdf5"/>
+
+                <!-- DECORATIVE CIRCLES -->
+
+                <circle cx="70" cy="70"
+                        r="40"
+                        fill="#a7f3d0"/>
+
+                <circle cx="430" cy="270"
+                        r="45"
+                        fill="#d1fae5"/>
+
+                <!-- COMPUTER -->
+
+                <rect x="100" y="50"
+                      width="300" height="190"
+                      rx="15"
+                      fill="#064e3b"/>
+
+                <!-- SCREEN -->
+
+                <rect x="115" y="65"
+                      width="270" height="160"
+                      rx="8"
+                      fill="#d1fae5"/>
+
+                <!-- SCREEN CONTENT -->
+
+                <rect x="140" y="90"
+                      width="150" height="12"
+                      rx="5"
+                      fill="#059669"/>
+
+                <rect x="140" y="115"
+                      width="210" height="8"
+                      rx="4"
+                      fill="#34d399"/>
+
+                <rect x="140" y="135"
+                      width="170" height="8"
+                      rx="4"
+                      fill="#6ee7b7"/>
+
+                <rect x="140" y="155"
+                      width="190" height="8"
+                      rx="4"
+                      fill="#34d399"/>
+
+                <!-- CENTRAL CIRCLE -->
+
+                <circle cx="250" cy="190"
+                        r="25"
+                        fill="#047857"/>
+
+                <text x="250" y="198"
+                      font-size="20"
+                      font-weight="bold"
+                      text-anchor="middle"
+                      fill="white">
+                    DW
+                </text>
+
+                <!-- STAND -->
+
+                <rect x="220" y="240"
+                      width="60" height="30"
+                      fill="#064e3b"/>
+
+                <rect x="180" y="270"
+                      width="140" height="10"
+                      rx="5"
+                      fill="#064e3b"/>
+
+                <!-- TITLE -->
+
+                <text x="250" y="320"
+                      font-size="19"
+                      font-weight="bold"
+                      text-anchor="middle"
+                      fill="#047857">
+                    SMART DIGITAL LEARNING
+                </text>
+
+            </svg>
+
+        </section>
+
+        <!-- AUDIO AND VIDEO -->
+
+        <section class="card" id="media">
+
+            <h2>Multimedia Learning Resources</h2>
+
+            <h3>Audio Learning</h3>
+
+            <p>
+                Listen to the audio included in this webpage.
+            </p>
+
+            <audio controls>
+                <source src="music/audio.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+
+            <h3 style="margin-top: 30px;">Video Learning</h3>
+
+            <p>
+                Watch the video included in this webpage.
+            </p>
+
+            <video controls width="650">
+                <source src="video/video.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+        </section>
+
+        <!-- STUDENT REGISTRATION FORM -->
+
+        <section class="card" id="registration">
+
+            <h2>Student Learning Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="fullname">Full Name:</label>
+
+                <input type="text"
+                       id="fullname"
+                       name="fullname"
+                       value="Mariam Zahra"
+                       required>
+
+                <label for="regno">Registration Number:</label>
+
+                <input type="text"
+                       id="regno"
+                       name="regno"
+                       value="2650023"
+                       required>
+
+                <label for="degree">Degree Program:</label>
+
+                <select id="degree" name="degree">
+
+                    <option selected>BS Cybersecurity</option>
+                    <option>BS Computer Science</option>
+                    <option>BS Artificial Intelligence</option>
+
+                </select>
+
+                <label for="university">University:</label>
+
+                <input type="text"
+                       id="university"
+                       name="university"
+                       value="Air University BHU Campus">
+
+                <label for="email">Email Address:</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email">
+
+                <label>Preferred Learning Method:</label>
+
+                <div>
+                    <input type="radio"
+                           id="online"
+                           name="learning"
+                           value="Online">
+
+                    <label for="online">Online Learning</label>
+                </div>
+
+                <div>
+                    <input type="radio"
+                           id="classroom"
+                           name="learning"
+                           value="Classroom">
+
+                    <label for="classroom">Classroom Learning</label>
+                </div>
+
+                <label>Learning Interests:</label>
+
+                <div>
+                    <input type="checkbox"
+                           id="digital"
+                           name="interest"
+                           value="Digital Wellness">
+
+                    <label for="digital">Digital Wellness</label>
+                </div>
+
+                <div>
+                    <input type="checkbox"
+                           id="cybersecurity"
+                           name="interest"
+                           value="Cybersecurity">
+
+                    <label for="cybersecurity">Cybersecurity</label>
+                </div>
+
+                <div>
+                    <input type="checkbox"
+                           id="web"
+                           name="interest"
+                           value="Web Development">
+
+                    <label for="web">Web Development</label>
+                </div>
+
+                <label for="message">Your Message:</label>
+
+                <textarea id="message"
+                          name="message"
+                          rows="4"
+                          placeholder="Write your learning goals"></textarea>
+
+                <button type="submit">
+                    Submit Registration
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Mariam Zahra</p>
+
+        <p>BS Cybersecurity | Air University BHU Campus</p>
+
+        <p>Registration Number: 2650023</p>
+
+        <p>Task 6 - Digital Wellness & Smart Study Habits</p>
+
+    </footer>
+
+</body>
+
+</html>
